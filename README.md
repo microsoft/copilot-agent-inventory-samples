@@ -27,6 +27,7 @@ At the time of writing, the API supports delegated permissions only with applica
 
 | Sample | Platform | Description |
 | --- | --- | --- |
+| [Agent Consolidation Planner](https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/) | Microsoft 365 Copilot Cowork plugin | Four file-based skills for inventory and usage Q&A, advisory governance reviews, consolidation planning, and contribution-led LOB discovery. Uses supplied registry CSV exports and optional usage reports without live tenant credentials or governance writes. Published in CAT Agent Skills. |
 | [Agent Steward](samples/agent-steward/) | Microsoft 365 Copilot Declarative Agent | A declarative agent built with theM365 Agents Toolkit for IT admins to discover, analyse, and govern Copilot agents — with a focus on identifying duplicates and surfacing org-wide consolidation opportunities. |
 | [Attestation - COMING SOON](samples/attestation/) | Microsoft Power Platform | A Power Automate-based solution that retrieves agent inventory from the API, stores it in SharePoint or Dataverse, and drives attestation and lifecycle management workflows. | **Sample coming soon**
 
